@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="ctx-drinkhub" name="Context Diagram">
+    <mxGraphModel dx="1320" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="Context Diagram — DrinkHub (MVP v0.2)" style="text;whiteSpace=wrap;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="400" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="sys" value="DrinkHub&#xa;(Hệ thống đặt đồ uống&#xa;trực tuyến)" style="ellipse;whiteSpace=wrap;fillColor=#d5f0dd;strokeColor=#2F9E5B;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="300" width="300" height="200" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="khach" value="Khách&#xa;(không cần tài khoản)" style="rounded=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="280" width="180" height="240" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ai" value="Dịch vụ AI&#xa;(API bên ngoài,&#xa;gợi ý đồ uống)" style="rounded=1;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="280" width="180" height="240" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="staff" value="Nhân viên" style="rounded=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="20" width="400" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="admin" value="Chủ cửa hàng (Admin)&#xa;(có mọi quyền của Nhân viên)" style="rounded=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="690" width="400" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f1" value="Yêu cầu xem menu&#xa;Mô tả nhu cầu (gợi ý AI)&#xa;Thông tin đặt hàng (tên, SĐT, giỏ)&#xa;Mã đơn + SĐT để xác thực tra cứu&#xa;Yêu cầu tra cứu / hủy trong phiên đơn" style="endArrow=classic;html=0;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0.05;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="khach" target="sys">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2" value="Menu, giá, tình trạng còn/hết&#xa;Gợi ý tối đa 3 cấu hình món&#xa;Xác nhận, mã và trạng thái đơn&#xa;Địa chỉ, SĐT, hạn và cách lấy hàng&#xa;Thông báo, lý do hủy công khai" style="endArrow=classic;html=0;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.05;exitY=0.7;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="sys" target="khach">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f3" value="Đăng nhập / đổi mật khẩu&#xa;Tìm, lọc và cập nhật đơn&#xa;Ghi nhận thu tiền, hoàn thành&#xa;Hủy đơn (kèm lý do)&#xa;Bật/tắt còn hàng món, topping" style="endArrow=classic;html=0;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.1;exitY=1;exitDx=0;exitDy=0;entryX=0.15;entryY=0.12;entryDx=0;entryDy=0;" edge="1" parent="1" source="staff" target="sys">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f4" value="Danh sách và chi tiết đơn&#xa;Đơn mới (tự làm mới)&#xa;Kết quả thao tác&#xa;Tình trạng món, topping" style="endArrow=classic;html=0;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.85;exitY=0.12;exitDx=0;exitDy=0;entryX=0.9;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="sys" target="staff">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f5" value="Đăng nhập&#xa;Dữ liệu menu: danh mục, món,&#xa;ảnh, giá, size, topping&#xa;Giờ mở cửa, thông tin cửa hàng&#xa;Quản lý tài khoản nhân viên" style="endArrow=classic;html=0;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.1;exitY=0;exitDx=0;exitDy=0;entryX=0.15;entryY=0.88;entryDx=0;entryDy=0;" edge="1" parent="1" source="admin" target="sys">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f6" value="Dữ liệu quản trị&#xa;Lịch sử đơn và trạng thái&#xa;Kết quả thao tác" style="endArrow=classic;html=0;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.85;exitY=0.88;exitDx=0;exitDy=0;entryX=0.9;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="sys" target="admin">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f7" value="Mô tả đã lọc thông tin cá nhân&#xa;Dữ liệu món ứng viên&#xa;(cấu hình, giá, thuộc tính)" style="endArrow=classic;html=0;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.95;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.2;entryDx=0;entryDy=0;" edge="1" parent="1" source="sys" target="ai">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f8" value="Tiêu chí trích xuất&#xa;Gợi ý cấu hình món&#xa;Lý do ngắn" style="endArrow=classic;html=0;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=0.95;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="ai" target="sys">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="note" value="Ghi chú bản dự thảo MVP v0.2&#xa;- Khách nhận tại quầy, trả tiền mặt. Nhân viên ghi nhận thu tiền và hoàn thành theo hai bước.&#xa;- Phiên tra cứu và tự hủy gắn với đơn đã xác thực.&#xa;- Xem menu và đặt hàng vẫn hoạt động khi AI gián đoạn." style="text;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=top;strokeColor=#999999;dashed=1;fillColor=#fafafa;spacingLeft=6;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="20" y="640" width="385" height="120" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
