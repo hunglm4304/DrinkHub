@@ -32,5 +32,5 @@ class Settings(BaseSettings):
                 origin.scheme != "https" for origin in self.cors_origins
         ):
             raise ValueError("phai su dung https")
-            return self
-        settings = Settings()
+        return self
+settings = Settings()
