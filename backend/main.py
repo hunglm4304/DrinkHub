@@ -1,7 +1,14 @@
 import psycopg
 from fastapi import FastAPI, HTTPException
 
+from app.common.exception.handlers import register_exception_handlers
+from app.middleware.request_id import add_request_id
+from app.router import api_router
+
 app = FastAPI(title="DrinkHub API")
+app.middleware("http")(add_request_id)
+register_exception_handlers(app)
+app.include_router(api_router)
 
 
 @app.get("/health")

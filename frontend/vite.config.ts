@@ -9,9 +9,12 @@ export default defineConfig({
     strictPort: true,
     watch: { usePolling: true },
     proxy: {
-      '/api': {
+      '^/api/health(?:/|\\?|$)': {
         target: 'http://backend:8000',
         rewrite: (path) => path.replace(/^\/api/, ''),
+      },
+      '^/api/v1(?:/|\\?|$)': {
+        target: 'http://backend:8000',
       },
     },
   },
